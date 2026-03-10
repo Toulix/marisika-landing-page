@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import "../styles/animations.css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a2332;
+  /* Marisika brand palette — from presentation PDF & logo */
+  --brand-primary: #1a5f7a;     /* Deep teal — "MARISIKA" text */
+  --brand-accent: #5a8a3c;      /* Olive green — "Lab'S" text */
+  --brand-copper: #a0703a;      /* Warm copper — section headings */
+  --brand-steel: #4a7a96;       /* Steel blue — cards / decoratives */
+  --brand-sand: #c49a6c;        /* Light sand */
+  --brand-muted: #eef4f7;       /* Light teal background */
+  --brand-dark: #1a2332;
+  --brand-muted-text: #4b6070;
+  --text-muted: #64748b;
+  --border-input: #d4e4ec;
+  --bg-input: #f6fafb;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-copper: var(--brand-copper);
+  --color-brand-steel: var(--brand-steel);
+  --color-brand-sand: var(--brand-sand);
+  --color-brand-muted: var(--brand-muted);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-muted-text: var(--brand-muted-text);
+  --color-text-muted: var(--text-muted);
+  --color-border-input: var(--border-input);
+  --color-bg-input: var(--bg-input);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-accent);
+  outline-offset: 2px;
+}
